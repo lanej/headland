@@ -24,7 +24,7 @@ def palette_preview(colors, glyphs):
     header_height, swatch_height, card_height = 40, 64, 105
 
     def columns(names):
-        return len(names) if len(names) == 5 else min(4, len(names))
+        return 3 if len(names) == 9 else 5 if len(names) == 5 else min(4, len(names))
 
     def rows(names):
         count = columns(names)

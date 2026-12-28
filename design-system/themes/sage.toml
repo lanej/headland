@@ -19,6 +19,7 @@ slate = "#8EA3BB"
 blue = "#95B5D3"
 cyan = "#8CC5CC"
 periwinkle = "#B7BDE3"
+twilight = "#394574"
 lichen = "#B7CB91"
 lavender = "#C4B2D9"
 success = "#A6CD82"
@@ -67,6 +68,7 @@ blue = "Blue"
 periwinkle = "Periwinkle"
 slate = "Slate"
 lavender = "Lavender"
+twilight = "Twilight"
 
 [palette_names.Campfire]
 amber = "Amber"
@@ -80,7 +82,7 @@ families = ["teal", "cyan", "blue", "periwinkle"]
 excluded = ["charcoal", "raised", "selected", "border", "text", "snow",
             "muted", "null_gray", "comment", "subtle", "statusline", "statusline_directory",
             "statusline_model", "tool_output", "inlay", "sage", "slate", "lichen",
-            "lavender", "success", "amber", "rose", "dusty_rose", "copper"]
+            "lavender", "twilight", "success", "amber", "rose", "dusty_rose", "copper"]
 lightness_delta = -0.0589
 chroma_delta = 0.0463
 hue_delta_degrees = 5.0

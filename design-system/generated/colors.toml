@@ -19,6 +19,7 @@
 "blue" = "#95B5D3"
 "cyan" = "#8CC5CC"
 "periwinkle" = "#B7BDE3"
+"twilight" = "#394574"
 "lichen" = "#B7CB91"
 "lavender" = "#C4B2D9"
 "success" = "#A6CD82"
@@ -74,6 +75,7 @@
 "periwinkle.variant" = "Deep Periwinkle"
 "slate" = "Slate"
 "lavender" = "Lavender"
+"twilight" = "Twilight"
 
 ["palette_names"."Campfire"]
 "amber" = "Amber"
