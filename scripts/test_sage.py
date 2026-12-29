@@ -19,11 +19,11 @@ class SageMidnightTests(unittest.TestCase):
     def test_every_color_has_one_name(self):
         names = self.colors["palette_names"]
         self.assertEqual(list(names), ["Redwood Shade", "Bay Fog", "Understory", "Pacific Dusk", "Campfire"])
-        self.assertEqual([len(group) for group in names.values()], [8, 7, 5, 8, 4])
+        self.assertEqual([len(group) for group in names.values()], [8, 7, 5, 9, 4])
         slots = [key for group in names.values() for key in group]
         self.assertCountEqual(slots, self.colors["palette"])
-        self.assertEqual(len(set(self.colors["palette"].values())), 32)
-        self.assertEqual(len(self.theme["palette"]), 28)
+        self.assertEqual(len(set(self.colors["palette"].values())), 33)
+        self.assertEqual(len(self.theme["palette"]), 29)
         self.assertEqual(len(self.colors["ansi"]), 16)
         self.assertEqual(self.colors["ansi"][0], "#17231E")
         self.assertEqual(self.colors["ansi"][15], "#EEF1EE")

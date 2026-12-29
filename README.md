@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**Headland** (formerly Sage Midnight) — natural color, deliberate contrast. A dark color system for code, terminals, interfaces, and long-form reading. Its 32 colors take their names from the Northern California coast.
+**Headland** (formerly Sage Midnight) — natural color, deliberate contrast. A dark color system for code, terminals, interfaces, and long-form reading. Its 33 colors take their names from the Northern California coast.
 
 <picture>
   <source media="(max-width: 580px)" srcset="design-system/generated/palette-mobile.svg">
-  <img src="design-system/generated/palette.svg" width="800" alt="All 32 Headland colors with names and hex values, grouped into Redwood Shade, Bay Fog, Understory, Pacific Dusk, and Campfire.">
+  <img src="design-system/generated/palette.svg" width="800" alt="All 33 Headland colors with names and hex values, grouped into Redwood Shade, Bay Fog, Understory, Pacific Dusk, and Campfire.">
 </picture>
 
 [Explore the swatches](https://lanej.io/headland/) · [Find a role](https://lanej.io/dotfiles/design-system/tokens/) · [Brand kit](brand/)
@@ -18,7 +18,7 @@ A swatch has a name. A role says where to use it. For example, **Deep Blue** is 
 
 ## How the colors work
 
-The [preset](design-system/themes/sage.toml) defines 28 base colors. Redwood Shade and Bay Fog progress from dark to light. Four chromatic colors each have a Deep companion.
+The [preset](design-system/themes/sage.toml) defines 29 base colors. Redwood Shade and Bay Fog progress from dark to light. Four chromatic colors each have a Deep companion.
 
 | Base | Deep companion | Role |
 | --- | --- | --- |

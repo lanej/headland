@@ -6,7 +6,7 @@
 
 [Full brand kit and usage guide](headland/) · [Primary mark](headland/marks/headland.svg) · [Horizontal logo](headland/marks/lockup-dark.svg)
 
-The original Sage Midnight landscape, palette values and family glyphs are unchanged. Legacy assets below remain available for older integrations.
+Twilight joins Pacific Dusk as the 33rd swatch. The original landscape, other swatches and family glyphs are unchanged. Legacy assets below remain available for older integrations.
 
 ## Legacy Sage Midnight assets
 

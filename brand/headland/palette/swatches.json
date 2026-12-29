@@ -145,6 +145,11 @@
       "name": "Lavender",
       "key": "lavender",
       "hex": "#C4B2D9"
+    },
+    {
+      "name": "Twilight",
+      "key": "twilight",
+      "hex": "#394574"
     }
   ],
   "Campfire": [
