@@ -28,6 +28,6 @@ Pacific Dusk includes Twilight (`#394574`), the sky behind the beacon. Blue and 
 | `licenses/` | DM Sans license |
 
 ## Source and migration
-- Original source: [lanej/sage-midnight](https://github.com/lanej/sage-midnight), `design-system/generated/colors.json`.
+- Original source: [Headland v0.3.0 palette](https://github.com/lanej/headland/blob/v0.3.0/design-system/generated/colors.json).
 - The v0.3.0 Coastal Dusk SVG preserves the approved geometry and colors with normalized SVG markup and metadata. The current Twilight mark follows that design.
 - The original AI-generated Northern California artwork is preserved as `artwork/northern-coast.webp` from the existing project.
