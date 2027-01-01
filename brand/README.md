@@ -4,7 +4,7 @@
 
 ![Headland brand sheet](headland/Headland-Brand-Sheet.png)
 
-[Full brand kit and usage guide](headland/) · [Primary mark](headland/marks/headland.svg) · [Horizontal logo](headland/marks/lockup-dark.svg)
+[Full brand kit and usage guide](headland/) · [Brand sheet (PDF)](headland/Headland-Brand-Sheet.pdf) · [Primary mark](headland/marks/headland.svg) · [Horizontal logo](headland/marks/lockup-dark.svg)
 
 Twilight joins Pacific Dusk as the 33rd swatch. The original landscape, other swatches and family glyphs are unchanged. Legacy assets below remain available for older integrations.
 
