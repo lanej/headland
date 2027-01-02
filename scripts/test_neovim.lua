@@ -15,6 +15,9 @@ assert(color("Comment") == role("syntax.comment"))
 assert(color("Function") == role("syntax.function"))
 assert(color("@function") == color("Function"))
 for group, semantic in pairs({
+  ["@function.call"] = "function", ["@function.method.call"] = "function",
+  ["@function.call.imported"] = "function.imported", ["DotfilesImportedFunction"] = "function.imported",
+  ["@variable.member"] = "member", ["@property"] = "member", ["Constant"] = "constant",
   ["@type.builtin"] = "primitive", ["@lsp.type.builtinType.rust"] = "primitive",
   ["@lsp.type.enumMember.rust"] = "variant", ["@constructor.rust"] = "variant",
   ["@boolean.true"] = "boolean.true", ["@boolean.false"] = "boolean.false",

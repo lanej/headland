@@ -36,7 +36,7 @@
       "fg": "#C4B2D9"
     },
     "constant": {
-      "fg": "#6FA3DC"
+      "fg": "#A491C8"
     },
     "constant.null": {
       "fg": "#8FB9A8"
@@ -108,7 +108,7 @@
       "fg": "#D7DFD9"
     },
     "function": {
-      "fg": "#8CC5CC"
+      "fg": "#6AB774"
     },
     "type": {
       "fg": "#B7BDE3"
@@ -141,16 +141,16 @@
       "fg": "#ACC8B7"
     },
     "variable.builtin.bash": {
-      "fg": "#A3B1A7"
+      "fg": "#8CC5CC"
     },
     "variable.member": {
-      "fg": "#A3B1A7"
+      "fg": "#8CC5CC"
     },
     "variable.member.zsh": {
-      "fg": "#A3B1A7"
+      "fg": "#8CC5CC"
     },
     "property": {
-      "fg": "#A3B1A7"
+      "fg": "#8CC5CC"
     },
     "property.toml": {},
     "punctuation.delimiter.toml": {
@@ -163,10 +163,10 @@
       "fg": "#ACC8B7"
     },
     "label.yaml": {
-      "fg": "#A3B1A7"
+      "fg": "#8CC5CC"
     },
     "attribute": {
-      "fg": "#8CC5CC"
+      "fg": "#6AB774"
     },
     "attribute.rust": {
       "fg": "#8EA3BB"

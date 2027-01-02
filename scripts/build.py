@@ -25,7 +25,7 @@ def palette_preview(colors, glyphs):
     header_height, swatch_height, card_height = 40, 64, 105
 
     def columns(names):
-        return 3 if len(names) in (6, 9) else 5 if len(names) == 5 else min(4, len(names))
+        return min(4, len(names))
 
     def rows(names):
         count = columns(names)
@@ -111,8 +111,8 @@ def mobile_palette_preview(colors, glyphs):
             count = 3 if len(entries) == 6 else min(4, len(entries))
             row, entries = entries[:count], entries[count:]
             widths = [(336 - 6 * (count - 1)) / count] * count
-            if [name for _, name in row] == ["Periwinkle", "Deep Periwinkle", "Slate", "Lavender"]:
-                widths = [76, 109, 63, 70]
+            if [name for _, name in row] == ["Periwinkle", "Deep Periwinkle", "Cool Violet"]:
+                widths = [96, 128, 100]
             x = 12
             for (key, name), width in zip(row, widths, strict=True):
                 color = palette[key]

@@ -71,7 +71,7 @@ axis = "identity"
 kind = "refinement"
 from = "syntax.function"
 to = "syntax.function.imported"
-family = "cyan"
+family = "green"
 minimum_oklab = 0.030
 maximum_oklab = 0.080
 max_hue_delta_degrees = 12
@@ -465,6 +465,54 @@ to = "syntax.primitive"
 minimum_oklab = 0.000
 maximum_oklab = 0.080
 
+[[relations]]
+id = "comment-vs-member"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.member"
+minimum_oklab = 0.100
+
+[[relations]]
+id = "comment-vs-parameter"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.parameter"
+minimum_oklab = 0.100
+
+[[relations]]
+id = "comment-vs-variable"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.variable"
+minimum_oklab = 0.100
+
+[[relations]]
+id = "comment-vs-constant"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.constant"
+minimum_oklab = 0.100
+
+[[relations]]
+id = "comment-vs-function"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.function"
+minimum_oklab = 0.100
+
+[[relations]]
+id = "comment-vs-function-imported"
+axis = "context"
+kind = "distinction"
+from = "syntax.comment"
+to = "syntax.function.imported"
+minimum_oklab = 0.100
+
 # These examples use one role across contexts.
 # A usage distinction can still be exposed by navigation or semantic metadata.
 [shared_treatments]
@@ -506,15 +554,15 @@ reason = "An error marker remains identifiable even when selected text uses inve
 "syntax.type" = "periwinkle"
 "syntax.variant" = "lavender"
 "syntax.lifetime" = "slate"
-"syntax.function" = "cyan"
-"syntax.function.imported" = "cyan.variant"
+"syntax.function" = "green"
+"syntax.function.imported" = "green.variant"
 "syntax.module" = "slate"
-"syntax.annotation" = "cyan"
+"syntax.annotation" = "green"
 "syntax.variable" = "text"
-"syntax.member" = "muted"
-"syntax.variable.reference" = "muted"
+"syntax.member" = "cyan"
+"syntax.variable.reference" = "cyan"
 "syntax.receiver" = "sage"
-"syntax.constant" = "blue.variant"
+"syntax.constant" = "cool_violet"
 "syntax.symbol" = "lichen.variant"
 "syntax.boolean.true" = "lavender"
 "syntax.boolean.false" = "lavender"
