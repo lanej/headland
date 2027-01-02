@@ -45,9 +45,9 @@ Blue marks a branch, Copper a return, and Blush a panic, throw or raise. Deep Li
 
 The [matrix](design-system/semantic-matrix.toml) specifies an exact match, a bounded interval for related roles, or a minimum separation. Compare Euclidean distances in OKLab before rounding. Bounds are inclusive. For example, a named type and variant must be 0.020–0.060 apart, a primitive and a Boolean 0.000–0.080 apart, and each Boolean at least 0.060 from both branches and strings. These are Headland design targets. They do not guarantee that every reader can distinguish two colors.
 
-Flint comments must stay at least 0.100 from fields, parameters, locals, constants and both kinds of calls. The former Stone field color measured 0.0589 from Flint. Cyan measures 0.1100. Local and imported calls must stay 0.030–0.080 apart and share a generated family.
+Flint comments must stay at least 0.100 from fields, parameters, locals, constants and both kinds of calls. Cyan measures 0.1100. Local and imported calls must stay 0.030–0.080 apart and share a generated family.
 
-The [heatmap](design-system/generated/syntax-matrix.svg) holds every other assignment fixed. Blue for true produces zero separation from a branch. Fern for true is only 0.0508 from Deep Lichen. Both fail even when the text is legible. Separately, every syntax foreground must reach 4.5∶1 relative luminance contrast on each of Midnight, Pine and Spruce. The build also rejects undeclared shared syntax colors, broken companion lineage, and assignments that disagree with their named slots.
+The [matrix graphic](design-system/generated/syntax-matrix.svg) shows each target alongside its measured distance. Every syntax foreground must reach 4.5∶1 relative luminance contrast on each of Midnight, Pine and Spruce. The build also rejects undeclared shared syntax colors, broken companion lineage, and assignments that disagree with their named slots.
 
 Run `python3 scripts/build.py --check` and `python3 -m unittest discover -s scripts` with Python 3.11 or later. Edit the [annotated samples](design-system/syntax-samples.json) and the role definitions, then regenerate with `python3 scripts/build.py`. The [review data](design-system/generated/syntax-review.json) feeds both the website and the visual comparison.
 

@@ -203,13 +203,12 @@ class SageMidnightTests(unittest.TestCase):
             with self.subTest(name=name, key=key), self.assertRaisesRegex(ValueError, error):
                 validate_matrix(matrix, roles, palette, "sage")
 
-    def test_discrete_values_and_counterexamples(self):
+    def test_discrete_values_and_published_measurements(self):
         roles = self.colors["roles"]
         for name in ("variant", "boolean.true", "boolean.false"):
             self.assertEqual(roles["syntax." + name], self.colors["palette"]["lavender"])
         review = json.loads(exports(SOURCE)["syntax-review.json"])
-        self.assertTrue(all(row["scores"][0]["result"] == "pass" for row in review["rows"]))
-        rows = {row["id"]: row for row in review["rows"]}
-        self.assertEqual(rows["branch-to-boolean-true"]["scores"][1]["result"], "close")
-        self.assertEqual(rows["true-to-string"]["scores"][2]["result"], "close")
-        self.assertEqual(rows["true-to-primitive"]["scores"][2]["result"], "far")
+        self.assertEqual(len(review["rows"]), 51)
+        self.assertTrue(all(row["supported"] for row in review["rows"]))
+        self.assertNotIn("labels", review)
+        self.assertFalse(any("scores" in row for row in review["rows"]))

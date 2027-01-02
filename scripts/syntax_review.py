@@ -5,7 +5,7 @@ import re
 
 from sage_core import read
 from theme_palette_variants import contrast
-from theme_semantic_matrix import distance, validate_matrix
+from theme_semantic_matrix import validate_matrix
 
 
 def tokens(line, roles):
@@ -20,14 +20,6 @@ def tokens(line, roles):
         cursor = match.end()
     if cursor < len(line):
         yield ["variable", line[cursor:]]
-
-
-def score(row, roles):
-    span = distance(roles[row["from"]], roles[row["to"]])
-    low = row["minimum_oklab"] or 0
-    high = 0 if row["kind"] == "alias" else row["maximum_oklab"]
-    result = "close" if span < low else "far" if high is not None and span > high else "pass"
-    return {"value": f"{span:.4f}", "result": result}
 
 
 def svg(width, height, content, roles, title):
@@ -58,9 +50,9 @@ def specimens(group, roles):
                "Headland syntax in Rust, Go and TypeScript")
 
 
-def heatmap(rows, labels, roles):
+def heatmap(rows, roles):
     content = []
-    for x, label in zip((18, 446, 610, 768, 926), ["Relationship", "OKLab target", *labels], strict=True):
+    for x, label in zip((18, 226, 446, 610), ["From", "To", "OKLab target", "Measured"], strict=True):
         content.append(f'<text x="{x}" y="28" font-weight="bold">{label}</text>')
     for i, row in enumerate(rows):
         y = 58 + 26 * i
@@ -69,39 +61,31 @@ def heatmap(rows, labels, roles):
             label = role.removeprefix("syntax.")
             content.append(f'<text x="{x}" y="{y}" fill="{roles[role]}">{label}</text>')
         content.append(f'<text x="446" y="{y}">{row["target"]}</text>')
-        for j, cell in enumerate(row["scores"]):
-            x = 610 + 158 * j
-            mark, ink = {"close": ("↓", "status.warning"), "far": ("↑", "syntax.abort"),
-                         "pass": ("✓", "status.success")}[cell["result"]]
-            content.append(f'<rect x="{x-6}" y="{y-16}" width="148" height="23" fill="{roles[ink]}" opacity=".13"/>')
-            content.append(f'<text x="{x}" y="{y}" fill="{roles[ink]}">{mark} {cell["value"]}</text>')
-    return svg(1080, 52 + len(rows) * 26, content, roles, "Headland · OKLab distance · ↓ too close / ↑ too far")
+        ink = roles["status.success"]
+        content.append(f'<rect x="604" y="{y-16}" width="132" height="23" fill="{ink}" opacity=".13"/>')
+        content.append(f'<text x="610" y="{y}" fill="{ink}">✓ {row["oklab_distance"]:.4f}</text>')
+    return svg(752, 52 + len(rows) * 26, content, roles, "Headland · OKLab distances")
 
 
 def review_exports(source, colors):
     roles, palette = colors["roles"], colors["palette"]
     matrix = validate_matrix(read(source / "semantic-matrix.toml"), roles, palette, "sage")
-    cases = {"Lavender": roles,
-             "Two blues": roles | {"syntax.boolean.true": palette["blue"], "syntax.boolean.false": palette["blue.variant"]},
-             "Fern / Lichen": roles | {"syntax.boolean.true": palette["success"], "syntax.boolean.false": palette["lichen"]}}
     rows = []
     for row in matrix["relations"]:
         if not all(row[k].startswith("syntax.") for k in ("from", "to")):
             continue
         lo, hi = row["minimum_oklab"], row["maximum_oklab"]
         row["target"] = "Same" if lo is None else f"≥ {lo:.3f}" if hi is None else f"{lo:.3f}–{hi:.3f}"
-        row["scores"] = [score(row, case) for case in cases.values()]
         rows.append(row)
-    rows.sort(key=lambda row: all(cell["result"] == "pass" for cell in row["scores"]))
     samples = json.loads((source / "syntax-samples.json").read_text())
     groups = {key: {lang: [list(tokens(line, roles)) for line in lines] for lang, lines in group.items()}
               for key, group in samples.items()}
     floors = {name: min(contrast(ink, roles[surface]) for role, ink in roles.items() if role.startswith("syntax."))
               for name, surface in zip(("Midnight", "Pine", "Spruce"), ("surface", "surface.raised", "surface.selected"))}
-    review = dict(labels=list(cases), rows=rows, samples=groups,
+    review = dict(rows=rows, samples=groups,
                   contrast={name: f"{ratio:.2f}" for name, ratio in floors.items()})
     return {"syntax-review.json": json.dumps(review, ensure_ascii=False, indent=2) + "\n",
-            "syntax-matrix.svg": heatmap(rows, list(cases), roles),
+            "syntax-matrix.svg": heatmap(rows, roles),
             "syntax-retry.svg": specimens(groups["Retry policy"], roles),
             "syntax-delivery.svg": specimens(groups["Delivery"], roles)}
 
