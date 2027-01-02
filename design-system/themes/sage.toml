@@ -76,12 +76,12 @@ copper = "Copper"
 rose = "Rose"
 dusty_rose = "Blush"
 
-# Generate a Deep shade only when a role uses it. All four use the same recipe.
+# Generate a Deep shade only when a role uses it. All five use the same recipe.
 [palette_variants]
-families = ["teal", "cyan", "blue", "periwinkle"]
+families = ["teal", "cyan", "blue", "periwinkle", "lichen"]
 excluded = ["charcoal", "raised", "selected", "border", "text", "snow",
             "muted", "null_gray", "comment", "subtle", "statusline", "statusline_directory",
-            "statusline_model", "tool_output", "inlay", "sage", "slate", "lichen",
+            "statusline_model", "tool_output", "inlay", "sage", "slate",
             "lavender", "twilight", "success", "amber", "rose", "dusty_rose", "copper"]
 lightness_delta = -0.0589
 chroma_delta = 0.0463
@@ -90,6 +90,7 @@ minimum_text_contrast = 4.5
 backgrounds = ["charcoal", "raised", "selected"]
 
 [roles]
+"markup.code" = "$lichen"
 surface = "$charcoal"
 "surface.raised" = "$raised"
 "surface.selected" = "$selected"
@@ -125,36 +126,38 @@ match = "$dusty_rose"
 "status.attention" = "$copper"
 "status.idle" = "$muted"
 "status.off" = "$subtle"
-"syntax.comment" = "$comment"
+"syntax.comment" = "$subtle"
 "comment.prose" = "$null_gray"
 "comment.issue" = "$dusty_rose"
 "syntax.keyword" = "$sage"
 "syntax.exit" = "$copper"
-"syntax.branch" = "$blue" # Experimental branch-family ink
-"syntax.abort" = "$rose" # Termination effect shares severity ink, not diagnostic state
+"syntax.branch" = "$blue"
+"syntax.abort" = "$dusty_rose"
 "syntax.function" = "$cyan"
 "syntax.function.imported" = "$cyan.variant"
 "syntax.module" = "$slate"
-"syntax.string" = "$lichen"
+"syntax.string" = "$lichen.variant"
+"syntax.primitive" = "$periwinkle.variant"
+"syntax.parameter" = "$null_gray"
 "syntax.type" = "$periwinkle"
-"syntax.variant" = "$periwinkle.variant"
+"syntax.variant" = "$lavender"
 "syntax.number" = "$teal.variant" # Cool quantity ink; separate from warning amber and nominal lavender
-"syntax.boolean.true" = "$blue"
+"syntax.boolean.true" = "$lavender"
 "syntax.boolean.false" = "$lavender"
-"syntax.null" = "$null_gray"
+"syntax.null" = "$teal"
 "syntax.constant" = "$blue.variant"
 "syntax.operator" = "$text"
 "syntax.special" = "@text"
 "syntax.escape" = "$amber"
 "syntax.interpolation" = "$amber"
 "syntax.annotation" = "@syntax.function"
-"syntax.lifetime" = "@syntax.type"
-"syntax.symbol" = "@syntax.string"
+"syntax.lifetime" = "$slate"
+"syntax.symbol" = "$lichen.variant"
 "syntax.variable" = "$text"
-"syntax.member" = "$teal"
+"syntax.member" = "$muted"
 "syntax.receiver" = "$sage"
 "syntax.section" = "$sage"
-"syntax.variable.reference" = "$teal"
+"syntax.variable.reference" = "$muted"
 "text.subtle" = "$subtle"
 "diff.add.emph.bg" = { mix = ["@surface", "@diff.add"], amount = 0.2 }
 "diff.delete.emph.bg" = { mix = ["@surface", "@diff.delete"], amount = 0.2 }

@@ -100,6 +100,11 @@
       "hex": "#B7CB91"
     },
     {
+      "name": "Deep Lichen",
+      "key": "lichen.variant",
+      "hex": "#97BF64"
+    },
+    {
       "name": "Fern",
       "key": "success",
       "hex": "#A6CD82"

@@ -20,10 +20,10 @@ class SageMidnightTests(unittest.TestCase):
     def test_every_color_has_one_name(self):
         names = self.colors["palette_names"]
         self.assertEqual(list(names), ["Redwood Shade", "Bay Fog", "Understory", "Pacific Dusk", "Campfire"])
-        self.assertEqual([len(group) for group in names.values()], [8, 7, 5, 9, 4])
+        self.assertEqual([len(group) for group in names.values()], [8, 7, 6, 9, 4])
         slots = [key for group in names.values() for key in group]
         self.assertCountEqual(slots, self.colors["palette"])
-        self.assertEqual(len(set(self.colors["palette"].values())), 33)
+        self.assertEqual(len(set(self.colors["palette"].values())), 34)
         self.assertEqual(len(self.theme["palette"]), 29)
         self.assertEqual(len(self.colors["ansi"]), 16)
         self.assertEqual(self.colors["ansi"][0], "#17231E")
@@ -133,7 +133,8 @@ class SageMidnightTests(unittest.TestCase):
             ("teal", "syntax.number", "#52B096"),
             ("cyan", "syntax.function.imported", "#44B9CC"),
             ("blue", "syntax.constant", "#6FA3DC"),
-            ("periwinkle", "syntax.variant", "#A4A5EB"),
+            ("lichen", "syntax.string", "#97BF64"),
+            ("periwinkle", "syntax.primitive", "#A4A5EB"),
         ]:
             with self.subTest(role=role):
                 self.assertEqual(roles[role], expected)
@@ -171,3 +172,28 @@ class SageMidnightTests(unittest.TestCase):
         roles["syntax.function.imported"] = roles["syntax.function"]
         with self.assertRaises(ValueError):
             validate_matrix(read(SOURCE / "semantic-matrix.toml"), roles, self.colors["palette"], "sage")
+
+    def test_review_bounds_and_aliases_fail_independently(self):
+        roles, palette = self.colors["roles"], self.colors["palette"]
+        for name, key, value, error in [
+            ("type-to-variant", "maximum_oklab", .025, "above"),
+            ("type-to-variant", "minimum_oklab", .05, "below"),
+            ("type-to-variant", "maximum_oklab", .01, "invalid upper bound"),
+            ("true-vs-false", "maximum_oklab", .08, "alias"),
+        ]:
+            matrix = read(SOURCE / "semantic-matrix.toml")
+            row = next(row for row in matrix["relations"] if row["id"] == name)
+            row[key] = value
+            with self.subTest(name=name, key=key), self.assertRaisesRegex(ValueError, error):
+                validate_matrix(matrix, roles, palette, "sage")
+
+    def test_discrete_values_and_counterexamples(self):
+        roles = self.colors["roles"]
+        for name in ("variant", "boolean.true", "boolean.false"):
+            self.assertEqual(roles["syntax." + name], self.colors["palette"]["lavender"])
+        review = json.loads(exports(SOURCE)["syntax-review.json"])
+        self.assertTrue(all(row["scores"][0]["result"] == "pass" for row in review["rows"]))
+        rows = {row["id"]: row for row in review["rows"]}
+        self.assertEqual(rows["branch-to-boolean-true"]["scores"][1]["result"], "close")
+        self.assertEqual(rows["true-to-string"]["scores"][2]["result"], "close")
+        self.assertEqual(rows["true-to-primitive"]["scores"][2]["result"], "far")
