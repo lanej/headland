@@ -148,7 +148,7 @@
 <text x="844" y="858" xml:space="preserve"><tspan fill="#D7DFD9">  });</tspan></text>
 <text x="844" y="878" xml:space="preserve"></text>
 <text x="844" y="898" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> (!res.</tspan><tspan fill="#8CC5CC">ok</tspan><tspan fill="#D7DFD9">) {</tspan></text>
-<text x="844" y="918" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#D89DAE">throw</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#ACC8B7">new</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">Error</tspan><tspan fill="#D7DFD9">(</tspan></text>
+<text x="844" y="918" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#D89DAE">throw</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">new</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">Error</tspan><tspan fill="#D7DFD9">(</tspan></text>
 <text x="844" y="938" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#97BF64">`Scan failed: </tspan><tspan fill="#E8C88B">${</tspan><tspan fill="#D7DFD9">res.</tspan><tspan fill="#8CC5CC">status</tspan><tspan fill="#E8C88B">}</tspan><tspan fill="#97BF64">`</tspan></text>
 <text x="844" y="958" xml:space="preserve"><tspan fill="#D7DFD9">    );</tspan></text>
 <text x="844" y="978" xml:space="preserve"><tspan fill="#D7DFD9">  }</tspan></text>

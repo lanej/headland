@@ -516,6 +516,15 @@
       </dict>
       <dict>
         <key>scope</key>
+        <string>keyword.operator.new</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#B7BDE3</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
         <string>constant.character.escape</string>
         <key>settings</key>
         <dict>

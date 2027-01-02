@@ -40,7 +40,7 @@ Follow a field from its definition through an initializer to a read. All three u
 
 [Compare the delivery handlers](design-system/generated/syntax-delivery.svg) · [Inspect the measured relationships](design-system/generated/syntax-matrix.svg) · [Explore the code gallery](https://lanej.io/headland/code/)
 
-Blue marks a branch, Copper a jump (`break`, `continue` or `goto`), Deep Copper a return, and Blush a panic, throw or raise. Deep Lichen keeps strings apart from Amber interpolation boundaries. These annotated specimens show the intended roles. An editor needs the corresponding parser or language server captures to distinguish a parameter from a local, or an imported call from a local one.
+Blue marks a branch, Copper a jump (`break`, `continue` or `goto`), Deep Copper a return, and Blush a panic, throw or raise. In a constructor expression, `new` shares Periwinkle with the type. In `throw new Error()` and `return new Date()`, the exit keeps its own color. Deep Lichen keeps strings apart from Amber interpolation boundaries. These annotated specimens show the intended roles. An editor needs the corresponding parser or language server captures to distinguish a parameter from a local, or an imported call from a local one.
 
 ### What would disprove a choice?
 

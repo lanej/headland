@@ -542,6 +542,7 @@ minimum_oklab = 0.100
 # These examples use one role across contexts.
 # A usage distinction can still be exposed by navigation or semantic metadata.
 [shared_treatments]
+"syntax.type" = ["named-type", "construction-new", "constructor-name"]
 "syntax.parameter" = ["parameter-binding", "rust-go-parameter-binding", "parameter-read"]
 "syntax.member" = ["field-definition", "initializer-key", "field-read"]
 "syntax.variable" = ["local-binding",

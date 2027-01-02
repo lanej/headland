@@ -61,6 +61,7 @@ string = "syntax.string"
 "meta.group.expansion.command.parens.shell meta.group.expansion.command.parens.shell punctuation.section.parens" = "syntax.interpolation"
 variable = "syntax.variable"
 "keyword.operator" = "syntax.operator"
+"keyword.operator.new" = "syntax.type"
 "constant.character.escape" = "syntax.escape"
 "markup.heading" = { role = "markup.heading", font_style = "bold" }
 "meta.table.header.markdown-gfm" = { role = "markup.table.header", font_style = "bold" }

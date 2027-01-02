@@ -83,6 +83,9 @@
     "keyword.operator": {
       "fg": "#D7DFD9"
     },
+    "keyword.operator.new": {
+      "fg": "#B7BDE3"
+    },
     "keyword.return.bash": {
       "fg": "#DB8D48"
     },

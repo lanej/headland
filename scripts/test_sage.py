@@ -204,6 +204,21 @@ class SageMidnightTests(unittest.TestCase):
             with self.subTest(name=name, key=key), self.assertRaisesRegex(ValueError, error):
                 validate_matrix(matrix, roles, palette, "sage")
 
+    def test_construction_uses_type_ink_without_absorbing_exits(self):
+        samples = json.loads(exports(SOURCE)["syntax-review.json"])["samples"]
+        contexts = set()
+        for group in samples.values():
+            for line in group["TypeScript"]:
+                tokens = [(role, text) for role, text in line if text.strip()]
+                for i, (role, text) in enumerate(tokens):
+                    if text == "new":
+                        self.assertEqual(role, "type")
+                        self.assertEqual(tokens[i + 1][0], "type")
+                        contexts.add(tokens[i - 1][0] if i else None)
+        self.assertIn("abort", contexts)
+        self.assertIn("exit", contexts)
+        self.assertIn("variable", contexts)
+
     def test_discrete_values_and_published_measurements(self):
         roles = self.colors["roles"]
         for name in ("variant", "boolean.true", "boolean.false"):

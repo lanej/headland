@@ -2934,6 +2934,123 @@
           ],
           [
             "function",
+            "retryAt"
+          ],
+          [
+            "variable",
+            "("
+          ],
+          [
+            "parameter",
+            "ms"
+          ],
+          [
+            "variable",
+            ": "
+          ],
+          [
+            "primitive",
+            "number"
+          ],
+          [
+            "variable",
+            ") {"
+          ]
+        ],
+        [
+          [
+            "variable",
+            "  "
+          ],
+          [
+            "keyword",
+            "const"
+          ],
+          [
+            "variable",
+            " now = "
+          ],
+          [
+            "type",
+            "new"
+          ],
+          [
+            "variable",
+            " "
+          ],
+          [
+            "type",
+            "Date"
+          ],
+          [
+            "variable",
+            "();"
+          ]
+        ],
+        [
+          [
+            "variable",
+            "  "
+          ],
+          [
+            "exit",
+            "return"
+          ],
+          [
+            "variable",
+            " "
+          ],
+          [
+            "type",
+            "new"
+          ],
+          [
+            "variable",
+            " "
+          ],
+          [
+            "type",
+            "Date"
+          ],
+          [
+            "variable",
+            "(now."
+          ],
+          [
+            "function",
+            "getTime"
+          ],
+          [
+            "variable",
+            "() + "
+          ],
+          [
+            "parameter",
+            "ms"
+          ],
+          [
+            "variable",
+            ");"
+          ]
+        ],
+        [
+          [
+            "variable",
+            "}"
+          ]
+        ],
+        [],
+        [
+          [
+            "keyword",
+            "function"
+          ],
+          [
+            "variable",
+            " "
+          ],
+          [
+            "function",
             "delay"
           ],
           [
@@ -3170,7 +3287,7 @@
             " "
           ],
           [
-            "keyword",
+            "type",
             "new"
           ],
           [
@@ -3541,15 +3658,19 @@
           ],
           [
             "string",
-            " in "
+            " at "
           ],
           [
             "interpolation",
             "${"
           ],
           [
+            "function",
+            "retryAt"
+          ],
+          [
             "variable",
-            "ms"
+            "(ms)"
           ],
           [
             "interpolation",
@@ -3557,7 +3678,7 @@
           ],
           [
             "string",
-            " ms`"
+            "`"
           ]
         ],
         [
@@ -6056,7 +6177,7 @@
             " "
           ],
           [
-            "keyword",
+            "type",
             "new"
           ],
           [

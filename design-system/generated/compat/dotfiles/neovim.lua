@@ -919,6 +919,9 @@ return {
 ["@keyword.function"] = {
 ["link"] = "Keyword",
 },
+["@keyword.operator.new"] = {
+["link"] = "Type",
+},
 ["@keyword.operator"] = {
 ["link"] = "Operator",
 },
