@@ -26,7 +26,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#9CAB9F</string>
+          <string>#909F95</string>
         </dict>
       </dict>
       <dict>
@@ -35,7 +35,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#B7CB91</string>
+          <string>#97BF64</string>
         </dict>
       </dict>
       <dict>
@@ -44,7 +44,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -53,7 +53,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -62,7 +62,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -71,7 +71,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -107,7 +107,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#95B5D3</string>
+          <string>#C4B2D9</string>
         </dict>
       </dict>
       <dict>
@@ -125,7 +125,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#B2BDB5</string>
+          <string>#8FB9A8</string>
         </dict>
       </dict>
       <dict>
@@ -139,7 +139,29 @@
       </dict>
       <dict>
         <key>scope</key>
-        <string>keyword.control.flow.return, keyword.control.return, keyword.control.flow.throw, keyword.control.flow.raise</string>
+        <string>keyword.control.flow.return, keyword.control.return</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#DB8D48</string>
+          <key>fontStyle</key>
+          <string />
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
+        <string>keyword.control.flow.throw, keyword.control.flow.raise, keyword.control.throw, keyword.control.raise</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#D89DAE</string>
+          <key>fontStyle</key>
+          <string />
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
+        <string>keyword.control.flow.break, keyword.control.flow.continue, keyword.control.flow.goto, keyword.control.break, keyword.control.continue, keyword.control.goto</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -165,7 +187,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8CC5CC</string>
+          <string>#6AB774</string>
         </dict>
       </dict>
       <dict>
@@ -174,7 +196,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8CC5CC</string>
+          <string>#6AB774</string>
         </dict>
       </dict>
       <dict>
@@ -237,7 +259,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#B7BDE3</string>
+          <string>#8EA3BB</string>
         </dict>
       </dict>
       <dict>
@@ -255,7 +277,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -273,7 +295,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#6FA3DC</string>
+          <string>#A491C8</string>
         </dict>
       </dict>
       <dict>
@@ -282,7 +304,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#6FA3DC</string>
+          <string>#A491C8</string>
         </dict>
       </dict>
       <dict>
@@ -291,7 +313,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#6FA3DC</string>
+          <string>#A491C8</string>
         </dict>
       </dict>
       <dict>
@@ -309,7 +331,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -318,7 +340,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -354,7 +376,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -381,7 +403,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8CC5CC</string>
+          <string>#6AB774</string>
         </dict>
       </dict>
       <dict>
@@ -390,7 +412,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#B7CB91</string>
+          <string>#97BF64</string>
         </dict>
       </dict>
       <dict>
@@ -426,7 +448,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -444,7 +466,7 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#8FB9A8</string>
+          <string>#8CC5CC</string>
         </dict>
       </dict>
       <dict>
@@ -490,6 +512,15 @@
         <dict>
           <key>foreground</key>
           <string>#D7DFD9</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
+        <string>keyword.operator.new</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#B7BDE3</string>
         </dict>
       </dict>
       <dict>

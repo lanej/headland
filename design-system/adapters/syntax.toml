@@ -13,8 +13,9 @@ string = "syntax.string"
 "constant.language.boolean.false.ruby, constant.language.boolean.false.go, constant.language.boolean.false.json, constant.language.boolean.false.ts, constant.language.boolean.false.rust, constant.language.boolean.false.python" = "syntax.boolean.false"
 "constant.language.null.ruby, constant.language.null.go, constant.language.null.json, constant.language.null.lua, constant.language.null.ts, constant.language.null.yaml, constant.language.null.python" = "syntax.null"
 "keyword, storage" = "syntax.keyword"
-# Scope native exit tokens only; handler and loop-control keywords stay structural.
-"keyword.control.flow.return, keyword.control.return, keyword.control.flow.throw, keyword.control.flow.raise" = { role = "syntax.exit", font_style = "" }
+"keyword.control.flow.return, keyword.control.return" = { role = "syntax.exit", font_style = "" }
+"keyword.control.flow.throw, keyword.control.flow.raise, keyword.control.throw, keyword.control.raise" = { role = "syntax.abort", font_style = "" }
+"keyword.control.flow.break, keyword.control.flow.continue, keyword.control.flow.goto, keyword.control.break, keyword.control.continue, keyword.control.goto" = { role = "syntax.jump", font_style = "" }
 # Python gives exception chaining `from` a child of the raise scope.
 "keyword.control.flow.raise.from.python" = { role = "syntax.keyword", font_style = "" }
 "entity.name.function, support.function" = "syntax.function"
@@ -60,6 +61,7 @@ string = "syntax.string"
 "meta.group.expansion.command.parens.shell meta.group.expansion.command.parens.shell punctuation.section.parens" = "syntax.interpolation"
 variable = "syntax.variable"
 "keyword.operator" = "syntax.operator"
+"keyword.operator.new" = "syntax.type"
 "constant.character.escape" = "syntax.escape"
 "markup.heading" = { role = "markup.heading", font_style = "bold" }
 "meta.table.header.markdown-gfm" = { role = "markup.table.header", font_style = "bold" }
