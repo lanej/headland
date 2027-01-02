@@ -37,6 +37,7 @@
   --sage-palette-periwinkle-variant: #A4A5EB;
   --sage-palette-lichen-variant: #97BF64;
   --sage-palette-green-variant: #14B05C;
+  --sage-palette-copper-variant: #DB8D48;
   --sage-color-midnight: var(--sage-palette-charcoal);
   --sage-color-shadow: var(--sage-palette-tool-output);
   --sage-color-pine: var(--sage-palette-raised);
@@ -72,6 +73,7 @@
   --sage-color-twilight: var(--sage-palette-twilight);
   --sage-color-amber: var(--sage-palette-amber);
   --sage-color-copper: var(--sage-palette-copper);
+  --sage-color-deep-copper: var(--sage-palette-copper-variant);
   --sage-color-rose: var(--sage-palette-rose);
   --sage-color-blush: var(--sage-palette-dusty-rose);
   --sage-role-markup-code: #B7CB91;
@@ -112,7 +114,8 @@
   --sage-role-comment-prose: #B2BDB5;
   --sage-role-comment-issue: #D89DAE;
   --sage-role-syntax-keyword: #ACC8B7;
-  --sage-role-syntax-exit: #DDA783;
+  --sage-role-syntax-jump: #DDA783;
+  --sage-role-syntax-exit: #DB8D48;
   --sage-role-syntax-branch: #95B5D3;
   --sage-role-syntax-abort: #D89DAE;
   --sage-role-syntax-function: #6AB774;

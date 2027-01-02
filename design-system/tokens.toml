@@ -55,6 +55,7 @@ match = "@status.success"
 "syntax.boolean.true" = "@syntax.number"
 "syntax.boolean.false" = "@syntax.number"
 "syntax.null" = "@syntax.number"
+"syntax.jump" = "@syntax.keyword"
 "syntax.exit" = "@syntax.keyword"
 "syntax.branch" = "@syntax.keyword" # Presets without a dedicated branching ink stay structural
 "syntax.abort" = "@syntax.function" # Abort is an effect, not automatically an editor diagnostic

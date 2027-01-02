@@ -30,16 +30,16 @@
 <text x="16" y="538" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#B2BDB5">id</tspan><tspan fill="#D7DFD9">: &amp;</tspan><tspan fill="#A4A5EB">str</tspan><tspan fill="#D7DFD9">,</tspan></text>
 <text x="16" y="558" xml:space="preserve"><tspan fill="#D7DFD9">    ) -&gt; io::</tspan><tspan fill="#B7BDE3">Result</tspan><tspan fill="#D7DFD9">&lt;</tspan><tspan fill="#A4A5EB">bool</tspan><tspan fill="#D7DFD9">&gt; {</tspan></text>
 <text x="16" y="578" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#ACC8B7">let</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#ACC8B7">mut</tspan><tspan fill="#D7DFD9"> item = </tspan><tspan fill="#ACC8B7">self</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#8CC5CC">store</tspan></text>
-<text x="16" y="598" xml:space="preserve"><tspan fill="#D7DFD9">            .</tspan><tspan fill="#6AB774">load</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">id</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">trim</tspan><tspan fill="#D7DFD9">())</tspan><tspan fill="#DDA783">?</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="16" y="598" xml:space="preserve"><tspan fill="#D7DFD9">            .</tspan><tspan fill="#6AB774">load</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">id</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">trim</tspan><tspan fill="#D7DFD9">())</tspan><tspan fill="#DB8D48">?</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="16" y="618" xml:space="preserve"></text>
 <text x="16" y="638" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> item.</tspan><tspan fill="#8CC5CC">delivered</tspan><tspan fill="#D7DFD9"> {</tspan></text>
-<text x="16" y="658" xml:space="preserve"><tspan fill="#D7DFD9">            </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#C4B2D9">Ok</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#C4B2D9">false</tspan><tspan fill="#D7DFD9">);</tspan></text>
+<text x="16" y="658" xml:space="preserve"><tspan fill="#D7DFD9">            </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#C4B2D9">Ok</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#C4B2D9">false</tspan><tspan fill="#D7DFD9">);</tspan></text>
 <text x="16" y="678" xml:space="preserve"><tspan fill="#D7DFD9">        }</tspan></text>
 <text x="16" y="698" xml:space="preserve"></text>
 <text x="16" y="718" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#909F95">// Save before reporting success.</tspan></text>
 <text x="16" y="738" xml:space="preserve"><tspan fill="#D7DFD9">        item.</tspan><tspan fill="#8CC5CC">delivered</tspan><tspan fill="#D7DFD9"> = </tspan><tspan fill="#C4B2D9">true</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="16" y="758" xml:space="preserve"><tspan fill="#D7DFD9">        item.</tspan><tspan fill="#8CC5CC">needs_review</tspan><tspan fill="#D7DFD9"> = </tspan><tspan fill="#C4B2D9">false</tspan><tspan fill="#D7DFD9">;</tspan></text>
-<text x="16" y="778" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#ACC8B7">self</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#8CC5CC">store</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">save</tspan><tspan fill="#D7DFD9">(&amp;item)</tspan><tspan fill="#DDA783">?</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="16" y="778" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#ACC8B7">self</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#8CC5CC">store</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">save</tspan><tspan fill="#D7DFD9">(&amp;item)</tspan><tspan fill="#DB8D48">?</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="16" y="798" xml:space="preserve"></text>
 <text x="16" y="818" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#14B05C">println!</tspan><tspan fill="#D7DFD9">(</tspan></text>
 <text x="16" y="838" xml:space="preserve"><tspan fill="#D7DFD9">            </tspan><tspan fill="#97BF64">&quot;delivered </tspan><tspan fill="#E8C88B">{}</tspan><tspan fill="#97BF64">&quot;</tspan><tspan fill="#D7DFD9">, item.</tspan><tspan fill="#8CC5CC">id</tspan></text>
@@ -80,10 +80,10 @@
 <text x="430" y="638" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> err != </tspan><tspan fill="#8FB9A8" font-style="italic">nil</tspan><tspan fill="#D7DFD9"> {</tspan></text>
 <text x="430" y="658" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> errors.</tspan><tspan fill="#14B05C">Is</tspan><tspan fill="#D7DFD9">(err, </tspan><tspan fill="#A491C8">ErrMissing</tspan><tspan fill="#D7DFD9">) {</tspan></text>
 <text x="430" y="678" xml:space="preserve"><tspan fill="#D7DFD9">            http.</tspan><tspan fill="#14B05C">NotFound</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">w</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#B2BDB5">r</tspan><tspan fill="#D7DFD9">)</tspan></text>
-<text x="430" y="698" xml:space="preserve"><tspan fill="#D7DFD9">            </tspan><tspan fill="#DDA783">return</tspan></text>
+<text x="430" y="698" xml:space="preserve"><tspan fill="#D7DFD9">            </tspan><tspan fill="#DB8D48">return</tspan></text>
 <text x="430" y="718" xml:space="preserve"><tspan fill="#D7DFD9">        }</tspan></text>
 <text x="430" y="738" xml:space="preserve"><tspan fill="#D7DFD9">        http.</tspan><tspan fill="#14B05C">Error</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">w</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#97BF64">&quot;try again&quot;</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#52B096">503</tspan><tspan fill="#D7DFD9">)</tspan></text>
-<text x="430" y="758" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DDA783">return</tspan></text>
+<text x="430" y="758" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DB8D48">return</tspan></text>
 <text x="430" y="778" xml:space="preserve"><tspan fill="#D7DFD9">    }</tspan></text>
 <text x="430" y="798" xml:space="preserve"></text>
 <text x="430" y="818" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B2BDB5">h</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#8CC5CC">Audit</tspan><tspan fill="#D7DFD9"> {</tspan></text>
@@ -102,7 +102,7 @@
 <text x="430" y="1078" xml:space="preserve"><tspan fill="#D7DFD9">    }</tspan></text>
 <text x="430" y="1098" xml:space="preserve"><tspan fill="#D7DFD9">    mux.</tspan><tspan fill="#6AB774">Handle</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#97BF64">&quot;POST /scan/{id}&quot;</tspan><tspan fill="#D7DFD9">, live)</tspan></text>
 <text x="430" y="1118" xml:space="preserve"><tspan fill="#D7DFD9">    mux.</tspan><tspan fill="#6AB774">Handle</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#97BF64">&quot;POST /quiet/{id}&quot;</tspan><tspan fill="#D7DFD9">, quiet)</tspan></text>
-<text x="430" y="1138" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> mux</tspan></text>
+<text x="430" y="1138" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> mux</tspan></text>
 <text x="430" y="1158" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="844" y="28" fill="#ACC8B7" font-weight="bold">TypeScript</text>
 <text x="844" y="58" xml:space="preserve"><tspan fill="#ACC8B7">type</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">Scan</tspan><tspan fill="#D7DFD9"> = {</tspan></text>
@@ -135,7 +135,7 @@
 <text x="844" y="598" xml:space="preserve"><tspan fill="#D7DFD9">      },</tspan></text>
 <text x="844" y="618" xml:space="preserve"><tspan fill="#D7DFD9">    }));</tspan></text>
 <text x="844" y="638" xml:space="preserve"></text>
-<text x="844" y="658" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> (!batch.</tspan><tspan fill="#8CC5CC">length</tspan><tspan fill="#D7DFD9">) </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#52B096">0</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="844" y="658" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> (!batch.</tspan><tspan fill="#8CC5CC">length</tspan><tspan fill="#D7DFD9">) </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#52B096">0</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="844" y="678" xml:space="preserve"></text>
 <text x="844" y="698" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#909F95">// Send a single batch per request.</tspan></text>
 <text x="844" y="718" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#ACC8B7">const</tspan><tspan fill="#D7DFD9"> res = </tspan><tspan fill="#ACC8B7">await</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#14B05C">fetch</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#97BF64">&quot;/scans&quot;</tspan><tspan fill="#D7DFD9">, {</tspan></text>
@@ -152,6 +152,6 @@
 <text x="844" y="938" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#97BF64">`Scan failed: </tspan><tspan fill="#E8C88B">${</tspan><tspan fill="#D7DFD9">res.</tspan><tspan fill="#8CC5CC">status</tspan><tspan fill="#E8C88B">}</tspan><tspan fill="#97BF64">`</tspan></text>
 <text x="844" y="958" xml:space="preserve"><tspan fill="#D7DFD9">    );</tspan></text>
 <text x="844" y="978" xml:space="preserve"><tspan fill="#D7DFD9">  }</tspan></text>
-<text x="844" y="998" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> batch.</tspan><tspan fill="#8CC5CC">length</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="844" y="998" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> batch.</tspan><tspan fill="#8CC5CC">length</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="844" y="1018" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 </g></svg>

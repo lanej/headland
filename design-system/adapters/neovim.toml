@@ -132,6 +132,11 @@ fg = "@syntax.keyword"
 [luaFunction]
 link = "Keyword"
 
+[DotfilesSyntaxJump]
+fg = "@syntax.jump"
+bold = false
+italic = false
+
 [DotfilesSyntaxExit]
 fg = "@syntax.exit"
 bold = false
@@ -928,6 +933,18 @@ link = "Keyword"
 
 ["@keyword.operator"]
 link = "Operator"
+
+["@keyword.jump"]
+link = "DotfilesSyntaxJump"
+
+["@keyword.break"]
+link = "DotfilesSyntaxJump"
+
+["@keyword.continue"]
+link = "DotfilesSyntaxJump"
+
+["@keyword.goto"]
+link = "DotfilesSyntaxJump"
 
 ["@keyword.return"]
 link = "DotfilesSyntaxExit"

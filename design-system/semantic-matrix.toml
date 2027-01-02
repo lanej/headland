@@ -24,7 +24,7 @@ title = "Structure and effect"
 description = "Ordinary structure differs from exits and embedded-expression boundaries"
 roles = ["syntax.keyword", "syntax.exit", "syntax.operator", "syntax.special",
          "syntax.escape", "syntax.interpolation", "syntax.section",
-         "syntax.branch", "syntax.abort"]
+         "syntax.branch", "syntax.jump", "syntax.abort"]
 
 [[axes]]
 id = "context"
@@ -321,6 +321,32 @@ to = "syntax.function"
 minimum_oklab = 0.060
 
 [[relations]]
+id = "jump-vs-exit"
+axis = "flow"
+kind = "distinction"
+from = "syntax.jump"
+to = "syntax.exit"
+minimum_oklab = 0.060
+maximum_oklab = 0.120
+
+[[relations]]
+id = "jump-vs-abort"
+axis = "flow"
+kind = "distinction"
+from = "syntax.jump"
+to = "syntax.abort"
+minimum_oklab = 0.060
+maximum_oklab = 0.120
+
+[[relations]]
+id = "jump-vs-branch"
+axis = "flow"
+kind = "distinction"
+from = "syntax.jump"
+to = "syntax.branch"
+minimum_oklab = 0.100
+
+[[relations]]
 id = "exit-vs-abort"
 axis = "flow"
 kind = "distinction"
@@ -524,7 +550,8 @@ minimum_oklab = 0.100
 "syntax.exit" = ["return-exit"]
 "syntax.abort" = ["raise-exit", "throw-exit", "panic-exit"]
 "syntax.keyword" = ["handler-keyword", "await-keyword", "yield-keyword"]
-"syntax.branch" = ["loop-keyword", "break-keyword", "continue-keyword"]
+"syntax.branch" = ["loop-keyword"]
+"syntax.jump" = ["break-keyword", "continue-keyword", "goto-keyword"]
 
 # These orderings describe adapter intent, not a claim that an LSP or
 # terminal renderer already implements them. Distinct channels retain meaning.
@@ -570,7 +597,8 @@ reason = "An error marker remains identifiable even when selected text uses inve
 "syntax.string" = "lichen.variant"
 "syntax.number" = "teal.variant"
 "syntax.keyword" = "sage"
-"syntax.exit" = "copper"
+"syntax.jump" = "copper"
+"syntax.exit" = "copper.variant"
 "syntax.branch" = "blue"
 "syntax.abort" = "dusty_rose"
 "syntax.operator" = "text"

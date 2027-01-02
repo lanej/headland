@@ -19,6 +19,11 @@ constant = "syntax.constant"
 "constant.builtin.tsx" = "syntax.null"
 "constant.builtin.yaml" = "syntax.null"
 keyword = "syntax.keyword"
+"keyword.jump" = "syntax.jump"
+"keyword.break" = "syntax.jump"
+"keyword.continue" = "syntax.jump"
+"keyword.goto" = "syntax.jump"
+"keyword.repeat" = "syntax.branch"
 "keyword.operator" = "syntax.operator"
 # Only configured native grammars get the narrow exit role. Their query
 # refinements separate yield and exception handlers from these captures.

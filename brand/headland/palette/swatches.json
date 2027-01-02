@@ -184,6 +184,11 @@
       "hex": "#DDA783"
     },
     {
+      "name": "Deep Copper",
+      "key": "copper.variant",
+      "hex": "#DB8D48"
+    },
+    {
       "name": "Rose",
       "key": "rose",
       "hex": "#F18C96"

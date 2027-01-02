@@ -41,6 +41,7 @@
 "periwinkle.variant" = "#A4A5EB"
 "lichen.variant" = "#97BF64"
 "green.variant" = "#14B05C"
+"copper.variant" = "#DB8D48"
 
 ["palette_names"]
 
@@ -88,6 +89,7 @@
 ["palette_names"."Campfire"]
 "amber" = "Amber"
 "copper" = "Copper"
+"copper.variant" = "Deep Copper"
 "rose" = "Rose"
 "dusty_rose" = "Blush"
 
@@ -130,7 +132,8 @@
 "comment.prose" = "#B2BDB5"
 "comment.issue" = "#D89DAE"
 "syntax.keyword" = "#ACC8B7"
-"syntax.exit" = "#DDA783"
+"syntax.jump" = "#DDA783"
+"syntax.exit" = "#DB8D48"
 "syntax.branch" = "#95B5D3"
 "syntax.abort" = "#D89DAE"
 "syntax.function" = "#6AB774"

@@ -133,10 +133,10 @@
       "from": "syntax.keyword",
       "to": "syntax.exit",
       "from_color": "#ACC8B7",
-      "to_color": "#DDA783",
+      "to_color": "#DB8D48",
       "minimum_oklab": 0.06,
       "maximum_oklab": null,
-      "oklab_distance": 0.104,
+      "oklab_distance": 0.1686,
       "supported": true,
       "target": "≥ 0.060"
     },
@@ -147,10 +147,10 @@
       "from": "syntax.number",
       "to": "syntax.exit",
       "from_color": "#52B096",
-      "to_color": "#DDA783",
+      "to_color": "#DB8D48",
       "minimum_oklab": 0.07,
       "maximum_oklab": null,
-      "oklab_distance": 0.1716,
+      "oklab_distance": 0.1891,
       "supported": true,
       "target": "≥ 0.070"
     },
@@ -393,10 +393,24 @@
       "target": "≥ 0.060"
     },
     {
-      "id": "exit-vs-abort",
+      "id": "jump-vs-exit",
       "axis": "flow",
       "kind": "distinction",
-      "from": "syntax.exit",
+      "from": "syntax.jump",
+      "to": "syntax.exit",
+      "from_color": "#DDA783",
+      "to_color": "#DB8D48",
+      "minimum_oklab": 0.06,
+      "maximum_oklab": 0.12,
+      "oklab_distance": 0.076,
+      "supported": true,
+      "target": "0.060–0.120"
+    },
+    {
+      "id": "jump-vs-abort",
+      "axis": "flow",
+      "kind": "distinction",
+      "from": "syntax.jump",
       "to": "syntax.abort",
       "from_color": "#DDA783",
       "to_color": "#D89DAE",
@@ -407,16 +421,44 @@
       "target": "0.060–0.120"
     },
     {
-      "id": "exit-vs-branch",
+      "id": "jump-vs-branch",
       "axis": "flow",
       "kind": "distinction",
-      "from": "syntax.exit",
+      "from": "syntax.jump",
       "to": "syntax.branch",
       "from_color": "#DDA783",
       "to_color": "#95B5D3",
       "minimum_oklab": 0.1,
       "maximum_oklab": null,
       "oklab_distance": 0.1358,
+      "supported": true,
+      "target": "≥ 0.100"
+    },
+    {
+      "id": "exit-vs-abort",
+      "axis": "flow",
+      "kind": "distinction",
+      "from": "syntax.exit",
+      "to": "syntax.abort",
+      "from_color": "#DB8D48",
+      "to_color": "#D89DAE",
+      "minimum_oklab": 0.06,
+      "maximum_oklab": 0.12,
+      "oklab_distance": 0.1196,
+      "supported": true,
+      "target": "0.060–0.120"
+    },
+    {
+      "id": "exit-vs-branch",
+      "axis": "flow",
+      "kind": "distinction",
+      "from": "syntax.exit",
+      "to": "syntax.branch",
+      "from_color": "#DB8D48",
+      "to_color": "#95B5D3",
+      "minimum_oklab": 0.1,
+      "maximum_oklab": null,
+      "oklab_distance": 0.1889,
       "supported": true,
       "target": "≥ 0.100"
     },
@@ -3346,7 +3388,7 @@
             "      "
           ],
           [
-            "branch",
+            "jump",
             "break"
           ],
           [
@@ -3448,7 +3490,7 @@
             "      "
           ],
           [
-            "branch",
+            "jump",
             "break"
           ],
           [

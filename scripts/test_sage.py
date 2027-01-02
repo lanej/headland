@@ -20,10 +20,10 @@ class SageMidnightTests(unittest.TestCase):
     def test_every_color_has_one_name(self):
         names = self.colors["palette_names"]
         self.assertEqual(list(names), ["Redwood Shade", "Bay Fog", "Understory", "Pacific Dusk", "Campfire"])
-        self.assertEqual([len(group) for group in names.values()], [8, 7, 8, 10, 4])
+        self.assertEqual([len(group) for group in names.values()], [8, 7, 8, 10, 5])
         slots = [key for group in names.values() for key in group]
         self.assertCountEqual(slots, self.colors["palette"])
-        self.assertEqual(len(set(self.colors["palette"].values())), 37)
+        self.assertEqual(len(set(self.colors["palette"].values())), 38)
         self.assertEqual(len(self.theme["palette"]), 31)
         self.assertEqual(len(self.colors["ansi"]), 16)
         self.assertEqual(self.colors["ansi"][0], "#17231E")
@@ -131,6 +131,7 @@ class SageMidnightTests(unittest.TestCase):
         roles = self.colors["roles"]
         for base, role, expected in [
             ("teal", "syntax.number", "#52B096"),
+            ("copper", "syntax.exit", "#DB8D48"),
             ("green", "syntax.function.imported", "#14B05C"),
             ("lichen", "syntax.string", "#97BF64"),
             ("periwinkle", "syntax.primitive", "#A4A5EB"),
@@ -208,7 +209,8 @@ class SageMidnightTests(unittest.TestCase):
         for name in ("variant", "boolean.true", "boolean.false"):
             self.assertEqual(roles["syntax." + name], self.colors["palette"]["lavender"])
         review = json.loads(exports(SOURCE)["syntax-review.json"])
-        self.assertEqual(len(review["rows"]), 51)
+        self.assertEqual(roles["syntax.jump"], self.colors["palette"]["copper"])
+        self.assertEqual(len(review["rows"]), 54)
         self.assertTrue(all(row["supported"] for row in review["rows"]))
         self.assertNotIn("labels", review)
         self.assertFalse(any("scores" in row for row in review["rows"]))

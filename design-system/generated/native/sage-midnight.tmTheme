@@ -139,7 +139,29 @@
       </dict>
       <dict>
         <key>scope</key>
-        <string>keyword.control.flow.return, keyword.control.return, keyword.control.flow.throw, keyword.control.flow.raise</string>
+        <string>keyword.control.flow.return, keyword.control.return</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#DB8D48</string>
+          <key>fontStyle</key>
+          <string />
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
+        <string>keyword.control.flow.throw, keyword.control.flow.raise, keyword.control.throw, keyword.control.raise</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#D89DAE</string>
+          <key>fontStyle</key>
+          <string />
+        </dict>
+      </dict>
+      <dict>
+        <key>scope</key>
+        <string>keyword.control.flow.break, keyword.control.flow.continue, keyword.control.flow.goto, keyword.control.break, keyword.control.continue, keyword.control.goto</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>

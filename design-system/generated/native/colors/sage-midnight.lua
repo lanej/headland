@@ -134,8 +134,13 @@ local theme = {
 ["luaFunction"] = {
 ["link"] = "Keyword",
 },
-["DotfilesSyntaxExit"] = {
+["DotfilesSyntaxJump"] = {
 ["fg"] = "#DDA783",
+["bold"] = false,
+["italic"] = false,
+},
+["DotfilesSyntaxExit"] = {
+["fg"] = "#DB8D48",
 ["bold"] = false,
 ["italic"] = false,
 },
@@ -916,6 +921,18 @@ local theme = {
 },
 ["@keyword.operator"] = {
 ["link"] = "Operator",
+},
+["@keyword.jump"] = {
+["link"] = "DotfilesSyntaxJump",
+},
+["@keyword.break"] = {
+["link"] = "DotfilesSyntaxJump",
+},
+["@keyword.continue"] = {
+["link"] = "DotfilesSyntaxJump",
+},
+["@keyword.goto"] = {
+["link"] = "DotfilesSyntaxJump",
 },
 ["@keyword.return"] = {
 ["link"] = "DotfilesSyntaxExit",
@@ -1841,7 +1858,8 @@ local theme = {
 ["comment.prose"] = "#B2BDB5",
 ["comment.issue"] = "#D89DAE",
 ["syntax.keyword"] = "#ACC8B7",
-["syntax.exit"] = "#DDA783",
+["syntax.jump"] = "#DDA783",
+["syntax.exit"] = "#DB8D48",
 ["syntax.branch"] = "#95B5D3",
 ["syntax.abort"] = "#D89DAE",
 ["syntax.function"] = "#6AB774",

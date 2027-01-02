@@ -39,7 +39,7 @@
 <text x="16" y="718" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> !policy.</tspan><tspan fill="#8CC5CC">enabled</tspan></text>
 <text x="16" y="738" xml:space="preserve"><tspan fill="#D7DFD9">        || </tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9"> &gt;= policy.</tspan><tspan fill="#8CC5CC">max_attempts</tspan></text>
 <text x="16" y="758" xml:space="preserve"><tspan fill="#D7DFD9">    {</tspan></text>
-<text x="16" y="778" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#C4B2D9">None</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="16" y="778" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#C4B2D9">None</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="16" y="798" xml:space="preserve"><tspan fill="#D7DFD9">    }</tspan></text>
 <text x="16" y="818" xml:space="preserve"></text>
 <text x="16" y="838" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#ACC8B7">let</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#ACC8B7">mut</tspan><tspan fill="#D7DFD9"> ms = policy.</tspan><tspan fill="#8CC5CC">delay_ms</tspan><tspan fill="#D7DFD9">;</tspan></text>
@@ -78,7 +78,7 @@
 <text x="475" y="418" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="475" y="438" xml:space="preserve"></text>
 <text x="475" y="458" xml:space="preserve"><tspan fill="#ACC8B7">func</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">backoff</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#A4A5EB">int</tspan><tspan fill="#D7DFD9">) </tspan><tspan fill="#A4A5EB">int</tspan><tspan fill="#D7DFD9"> {</tspan></text>
-<text x="475" y="478" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">min</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9"> * </tspan><tspan fill="#52B096">2</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#52B096">60_000</tspan><tspan fill="#D7DFD9">)</tspan></text>
+<text x="475" y="478" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">min</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9"> * </tspan><tspan fill="#52B096">2</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#52B096">60_000</tspan><tspan fill="#D7DFD9">)</tspan></text>
 <text x="475" y="498" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="475" y="518" xml:space="preserve"></text>
 <text x="475" y="538" xml:space="preserve"><tspan fill="#ACC8B7">func</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">delay</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#B2BDB5">limit</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#A4A5EB">int</tspan><tspan fill="#D7DFD9">) (</tspan><tspan fill="#A4A5EB">int</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#A4A5EB">bool</tspan><tspan fill="#D7DFD9">) {</tspan></text>
@@ -98,7 +98,7 @@
 <text x="475" y="818" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#909F95">// Stop once the budget is spent.</tspan></text>
 <text x="475" y="838" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> !policy.</tspan><tspan fill="#8CC5CC">Enabled</tspan><tspan fill="#D7DFD9"> ||</tspan></text>
 <text x="475" y="858" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9"> &gt;= policy.</tspan><tspan fill="#8CC5CC">MaxAttempts</tspan><tspan fill="#D7DFD9"> {</tspan></text>
-<text x="475" y="878" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#52B096">0</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#C4B2D9">false</tspan></text>
+<text x="475" y="878" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#52B096">0</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#C4B2D9">false</tspan></text>
 <text x="475" y="898" xml:space="preserve"><tspan fill="#D7DFD9">    }</tspan></text>
 <text x="475" y="918" xml:space="preserve"></text>
 <text x="475" y="938" xml:space="preserve"><tspan fill="#D7DFD9">    ms := policy.</tspan><tspan fill="#8CC5CC">DelayMS</tspan></text>
@@ -113,7 +113,7 @@
 <text x="475" y="1118" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#97BF64">&quot;retry </tspan><tspan fill="#E8C88B">%d</tspan><tspan fill="#97BF64"> in </tspan><tspan fill="#E8C88B">%d</tspan><tspan fill="#97BF64"> ms</tspan><tspan fill="#E8C88B">\n</tspan><tspan fill="#97BF64">&quot;</tspan><tspan fill="#D7DFD9">,</tspan></text>
 <text x="475" y="1138" xml:space="preserve"><tspan fill="#D7DFD9">        </tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9">, ms,</tspan></text>
 <text x="475" y="1158" xml:space="preserve"><tspan fill="#D7DFD9">    )</tspan></text>
-<text x="475" y="1178" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> ms, </tspan><tspan fill="#C4B2D9">true</tspan></text>
+<text x="475" y="1178" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> ms, </tspan><tspan fill="#C4B2D9">true</tspan></text>
 <text x="475" y="1198" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="934" y="28" fill="#ACC8B7" font-weight="bold">TypeScript</text>
 <text x="934" y="58" xml:space="preserve"><tspan fill="#ACC8B7">import</tspan><tspan fill="#D7DFD9"> { </tspan><tspan fill="#14B05C">log</tspan><tspan fill="#D7DFD9"> } </tspan><tspan fill="#ACC8B7">from</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#97BF64">&quot;node:console&quot;</tspan><tspan fill="#D7DFD9">;</tspan></text>
@@ -133,7 +133,7 @@
 <text x="934" y="338" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="934" y="358" xml:space="preserve"></text>
 <text x="934" y="378" xml:space="preserve"><tspan fill="#ACC8B7">function</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">backoff</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9">: </tspan><tspan fill="#A4A5EB">number</tspan><tspan fill="#D7DFD9">) {</tspan></text>
-<text x="934" y="398" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#8EA3BB">Math</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">min</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9"> * </tspan><tspan fill="#52B096">2</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#52B096">60_000</tspan><tspan fill="#D7DFD9">);</tspan></text>
+<text x="934" y="398" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#8EA3BB">Math</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#6AB774">min</tspan><tspan fill="#D7DFD9">(</tspan><tspan fill="#B2BDB5">ms</tspan><tspan fill="#D7DFD9"> * </tspan><tspan fill="#52B096">2</tspan><tspan fill="#D7DFD9">, </tspan><tspan fill="#52B096">60_000</tspan><tspan fill="#D7DFD9">);</tspan></text>
 <text x="934" y="418" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 <text x="934" y="438" xml:space="preserve"></text>
 <text x="934" y="458" xml:space="preserve"><tspan fill="#ACC8B7">function</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#6AB774">delay</tspan><tspan fill="#D7DFD9">(</tspan></text>
@@ -155,22 +155,22 @@
 <text x="934" y="778" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#909F95">// Stop once the budget is spent.</tspan></text>
 <text x="934" y="798" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#95B5D3">if</tspan><tspan fill="#D7DFD9"> (!policy.</tspan><tspan fill="#8CC5CC">enabled</tspan><tspan fill="#D7DFD9"> ||</tspan></text>
 <text x="934" y="818" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9"> &gt;= policy.</tspan><tspan fill="#8CC5CC">maxAttempts</tspan><tspan fill="#D7DFD9">) {</tspan></text>
-<text x="934" y="838" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#8FB9A8" font-style="italic">null</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="934" y="838" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#8FB9A8" font-style="italic">null</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="934" y="858" xml:space="preserve"><tspan fill="#D7DFD9">  }</tspan></text>
 <text x="934" y="878" xml:space="preserve"></text>
 <text x="934" y="898" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#ACC8B7">let</tspan><tspan fill="#D7DFD9"> ms = policy.</tspan><tspan fill="#8CC5CC">delayMs</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="934" y="918" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#95B5D3">switch</tspan><tspan fill="#D7DFD9"> (policy.</tspan><tspan fill="#8CC5CC">mode</tspan><tspan fill="#D7DFD9">) {</tspan></text>
 <text x="934" y="938" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">case</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">RetryMode</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#C4B2D9">Fixed</tspan><tspan fill="#D7DFD9">:</tspan></text>
-<text x="934" y="958" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#95B5D3">break</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="934" y="958" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#DDA783">break</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="934" y="978" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#95B5D3">case</tspan><tspan fill="#D7DFD9"> </tspan><tspan fill="#B7BDE3">RetryMode</tspan><tspan fill="#D7DFD9">.</tspan><tspan fill="#C4B2D9">Exponential</tspan><tspan fill="#D7DFD9">:</tspan></text>
 <text x="934" y="998" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#95B5D3">for</tspan><tspan fill="#D7DFD9"> (</tspan><tspan fill="#ACC8B7">let</tspan><tspan fill="#D7DFD9"> i = </tspan><tspan fill="#52B096">0</tspan><tspan fill="#D7DFD9">; i &lt; </tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#D7DFD9">; i++) {</tspan></text>
 <text x="934" y="1018" xml:space="preserve"><tspan fill="#D7DFD9">        ms = </tspan><tspan fill="#6AB774">backoff</tspan><tspan fill="#D7DFD9">(ms);</tspan></text>
 <text x="934" y="1038" xml:space="preserve"><tspan fill="#D7DFD9">      }</tspan></text>
-<text x="934" y="1058" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#95B5D3">break</tspan><tspan fill="#D7DFD9">;</tspan></text>
+<text x="934" y="1058" xml:space="preserve"><tspan fill="#D7DFD9">      </tspan><tspan fill="#DDA783">break</tspan><tspan fill="#D7DFD9">;</tspan></text>
 <text x="934" y="1078" xml:space="preserve"><tspan fill="#D7DFD9">  }</tspan></text>
 <text x="934" y="1098" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#14B05C">log</tspan><tspan fill="#D7DFD9">(</tspan></text>
 <text x="934" y="1118" xml:space="preserve"><tspan fill="#D7DFD9">    </tspan><tspan fill="#97BF64">`retry </tspan><tspan fill="#E8C88B">${</tspan><tspan fill="#B2BDB5">tries</tspan><tspan fill="#E8C88B">}</tspan><tspan fill="#97BF64"> in </tspan><tspan fill="#E8C88B">${</tspan><tspan fill="#D7DFD9">ms</tspan><tspan fill="#E8C88B">}</tspan><tspan fill="#97BF64"> ms`</tspan></text>
 <text x="934" y="1138" xml:space="preserve"><tspan fill="#D7DFD9">  );</tspan></text>
-<text x="934" y="1158" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DDA783">return</tspan><tspan fill="#D7DFD9"> ms;</tspan></text>
+<text x="934" y="1158" xml:space="preserve"><tspan fill="#D7DFD9">  </tspan><tspan fill="#DB8D48">return</tspan><tspan fill="#D7DFD9"> ms;</tspan></text>
 <text x="934" y="1178" xml:space="preserve"><tspan fill="#D7DFD9">}</tspan></text>
 </g></svg>

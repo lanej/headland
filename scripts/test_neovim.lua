@@ -22,6 +22,8 @@ for group, semantic in pairs({
   ["@lsp.type.enumMember.rust"] = "variant", ["@constructor.rust"] = "variant",
   ["@boolean.true"] = "boolean.true", ["@boolean.false"] = "boolean.false",
   ["@lsp.type.parameter"] = "parameter", ["@lsp.type.property"] = "member",
+  ["@keyword.repeat"] = "branch", ["@keyword.break"] = "jump",
+  ["@keyword.continue"] = "jump", ["@keyword.goto"] = "jump", ["@keyword.throw"] = "abort",
   ["@keyword.conditional"] = "branch", ["@keyword.return"] = "exit",
   ["@function.macro.abort.rust"] = "abort", ["@constant.builtin.typescript"] = "null",
 }) do

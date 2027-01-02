@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-**Headland** (formerly Sage Midnight) — natural color, deliberate contrast. A dark color system for code, terminals, interfaces, and long-form reading. Its 37 colors take their names from the Northern California coast.
+**Headland** (formerly Sage Midnight) — natural color, deliberate contrast. A dark color system for code, terminals, interfaces, and long-form reading. Its 38 colors take their names from the Northern California coast.
 
 <picture>
   <source media="(max-width: 580px)" srcset="design-system/generated/palette-mobile.svg">
-  <img src="design-system/generated/palette.svg" width="800" alt="All 37 Headland colors with names and hex values, grouped into Redwood Shade, Bay Fog, Understory, Pacific Dusk, and Campfire.">
+  <img src="design-system/generated/palette.svg" width="800" alt="All 38 Headland colors with names and hex values, grouped into Redwood Shade, Bay Fog, Understory, Pacific Dusk, and Campfire.">
 </picture>
 
 [Explore the swatches](https://lanej.io/headland/) · [Find a role](https://lanej.io/dotfiles/design-system/tokens/) · [Brand kit](brand/)
@@ -18,10 +18,11 @@ A swatch has a name. A role says where to use it. For example, **Cool Violet** i
 
 ## How the colors work
 
-The [preset](design-system/themes/sage.toml) defines 31 base colors. Redwood Shade and Bay Fog progress from dark to light. Six chromatic colors each have a Deep companion.
+The [preset](design-system/themes/sage.toml) defines 31 base colors. Redwood Shade and Bay Fog progress from dark to light. Seven chromatic colors each have a Deep companion.
 
 | Base | Deep companion | Role |
 | --- | --- | --- |
+| Copper | Deep Copper `#DB8D48` | `syntax.exit` |
 | Teal | Deep Teal `#52B096` | `syntax.number` |
 | Green | Deep Green `#14B05C` | `syntax.function.imported` |
 | Cyan | Deep Cyan `#44B9CC` | Available to adapters |
@@ -39,7 +40,7 @@ Follow a field from its definition through an initializer to a read. All three u
 
 [Compare the delivery handlers](design-system/generated/syntax-delivery.svg) · [Inspect the measured relationships](design-system/generated/syntax-matrix.svg) · [Explore the code gallery](https://lanej.io/headland/code/)
 
-Blue marks a branch, Copper a return, and Blush a panic, throw or raise. Deep Lichen keeps strings apart from Amber interpolation boundaries. These annotated specimens show the intended roles. An editor needs the corresponding parser or language server captures to distinguish a parameter from a local, or an imported call from a local one.
+Blue marks a branch, Copper a jump (`break`, `continue` or `goto`), Deep Copper a return, and Blush a panic, throw or raise. Deep Lichen keeps strings apart from Amber interpolation boundaries. These annotated specimens show the intended roles. An editor needs the corresponding parser or language server captures to distinguish a parameter from a local, or an imported call from a local one.
 
 ### What would disprove a choice?
 

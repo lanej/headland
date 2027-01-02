@@ -82,11 +82,11 @@ dusty_rose = "Blush"
 
 # Generate a Deep shade for each family, retaining the original companions for consumers.
 [palette_variants]
-families = ["teal", "cyan", "blue", "periwinkle", "lichen", "green"]
+families = ["teal", "cyan", "blue", "periwinkle", "lichen", "green", "copper"]
 excluded = ["charcoal", "raised", "selected", "border", "text", "snow",
             "muted", "null_gray", "comment", "subtle", "statusline", "statusline_directory",
             "statusline_model", "tool_output", "inlay", "sage", "slate",
-            "cool_violet", "lavender", "twilight", "success", "amber", "rose", "dusty_rose", "copper"]
+            "cool_violet", "lavender", "twilight", "success", "amber", "rose", "dusty_rose"]
 lightness_delta = -0.0589
 chroma_delta = 0.0463
 hue_delta_degrees = 5.0
@@ -134,7 +134,8 @@ match = "$dusty_rose"
 "comment.prose" = "$null_gray"
 "comment.issue" = "$dusty_rose"
 "syntax.keyword" = "$sage"
-"syntax.exit" = "$copper"
+"syntax.jump" = "$copper"
+"syntax.exit" = "$copper.variant"
 "syntax.branch" = "$blue"
 "syntax.abort" = "$dusty_rose"
 "syntax.function" = "$green"
